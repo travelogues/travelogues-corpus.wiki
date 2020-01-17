@@ -9,7 +9,7 @@ The metadata provided originally stems from the Austrian National Library's old 
 
 ### Travelogues (1)
 Instead of extracting metadata from the library's catalogue to transform it in a stand-alone database, we decided to use the library's administration system (ALMA - Exlibrisgroup) for initial search queries, for corpus-setup, for data-cleaning and data-enrichment. Therefore a unique application-profile has been developed, finding appropriate solutions for the project needs by following the rules valid in the OBV (Österreichischer Bibliothekenverbund). 
-Each copy was carefully cecked and edition extensively described by using information given in the resource itself or in domain-specific databases and bibliografies like [VD16 ](https://www.bsb-muenchen.de/sammlungen/historische-drucke/recherche/vd-16/), [VD17 ](http://www.vd17.de/), [VD18](https://gso.gbv.de/DB=1.65/?COOKIE=U8179,K8179,D1.65,E68eef848-a,I0,B8458++++++,SY,A,H6-12,,16-17,,19-21,,30,,50,,60-62,,73-75,,77,,88-90,NOESTERR.+NATIONALBIB+WIEN,R193.171.142.43,FN) or the [Bibliografie Reiseliteratur Eutin](https://lb-eutin.kreis-oh.de/index.php?id=352). 
+Each copy was carefully cecked and each edition extensively described by using information given in the resource itself or in domain-specific databases and bibliografies like [VD16 ](https://www.bsb-muenchen.de/sammlungen/historische-drucke/recherche/vd-16/), [VD17 ](http://www.vd17.de/), [VD18](https://gso.gbv.de/DB=1.65/?COOKIE=U8179,K8179,D1.65,E68eef848-a,I0,B8458++++++,SY,A,H6-12,,16-17,,19-21,,30,,50,,60-62,,73-75,,77,,88-90,NOESTERR.+NATIONALBIB+WIEN,R193.171.142.43,FN) or the [Bibliografie Reiseliteratur Eutin](https://lb-eutin.kreis-oh.de/index.php?id=352). 
 For individual elements and values see the list below. 
 
 #### Format
