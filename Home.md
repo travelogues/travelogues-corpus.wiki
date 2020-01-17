@@ -1,0 +1,27 @@
+# Documentation for Metadata in travelogues-corpus **!!UNDER CONSTRUCTION!!**
+
+## Introduction
+This documentation is intended to provide information on (1) how the metadata for the travelogues-corpus has been edited, (2) which dataformat and (3) controlled vocabularies were used. A list of used entities with detailed explanations is added as well (4). 
+
+## How metadata has been edited
+### History 
+The metadata provided originally stems from the Austrian National Library's old card catalogues. From 1848 until the beginning of the 20th century an extensive handwritten card catalogue was produced. Each sheet contained information on authors, titels, place of publication and year of publication as well as the edition's format and the copy's shelfmark. In the 1960ies those sheets were transferred to typewritten standardized cards by shortening information given. For the alphabetical subject-catalogue cards were enriched with subject-headings following a local controlled vocabulary. Later these cards were OCR-ed and the extracted data ingested into the library administration system. Many mistakes were corrected and much lost information restored in the course of the Austrian-Books-Online project (ABO). Due to restricted resources metadata could not be enriched substantially in the ABO-project. For the Travelogues-project much of cleaning, evaluating and enriching metadata had to be done manually. 
+
+### Travelogues (1)
+Instead of extracting metadata from the library's catalogue to transform it in a stand-alone database, we decided to use the library's administration system (ALMA - Exlibrisgroup) for initial search queries, for corpus-setup, for data-cleaning and data-enrichment. Therefore a unique application-profile has been developed, finding appropriate solutions for the project needs by following the rules valid in the OBV (Österreichischer Bibliothekenverbund). 
+
+#### Format
+We applied **RDA** (Resource Description & Access [RDA-Toolkit ](http://access.rdatoolkit.org/)) by considering special amendments for the German-speaking countries (D-A-CH) as well as for Old books ([Sonermaterialien Alte Drucke](https://wiki.dnb.de/display/RDAINFO/AG+Alte+Drucke+%7C+RDA+und+Sondermaterialien). 
+
+Rules applied: **RDA** | RDA-amendments D-A-CH | Amendments for Old books (AG Alte Drucke) 
+Language: **German**
+Dataformat: **MARC21**
+
+## How metadata has been retrieved
+The metadata provided here has been retrieved using the SACHA-infrastructure ([SACHA](iiif.onb.ac.at). Each manifest contains MODS (Metadata Object Description Schema) and METS (Metadata Encoding And Transmission Standard) in JSON-Format. 
+
+Each **barcode** is identifier for a single copy of a distinct edition as well as the copy's digital representation.  
+
+ 
+ 
+
