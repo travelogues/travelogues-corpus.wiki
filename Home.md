@@ -9,6 +9,8 @@ The metadata provided originally stems from the Austrian National Library's old 
 
 ### Travelogues (1)
 Instead of extracting metadata from the library's catalogue to transform it in a stand-alone database, we decided to use the library's administration system (ALMA - Exlibrisgroup) for initial search queries, for corpus-setup, for data-cleaning and data-enrichment. Therefore a unique application-profile has been developed, finding appropriate solutions for the project needs by following the rules valid in the OBV (Österreichischer Bibliothekenverbund). 
+Each copy was carefully cecked and edition extensively described by using information given in the resource itself or in domain-specific databases and bibliografies like [VD16 ](https://www.bsb-muenchen.de/sammlungen/historische-drucke/recherche/vd-16/), [VD17 ](http://www.vd17.de/), [VD18](https://gso.gbv.de/DB=1.65/?COOKIE=U8179,K8179,D1.65,E68eef848-a,I0,B8458++++++,SY,A,H6-12,,16-17,,19-21,,30,,50,,60-62,,73-75,,77,,88-90,NOESTERR.+NATIONALBIB+WIEN,R193.171.142.43,FN) or the [Bibliografie Reiseliteratur Eutin](https://lb-eutin.kreis-oh.de/index.php?id=352). 
+For individual elements and values see the list below. 
 
 #### Format
 We applied **RDA** (Resource Description & Access [RDA-Toolkit ](http://access.rdatoolkit.org/)) by considering special amendments for the German-speaking countries (D-A-CH) as well as for Old books ([Sonermaterialien Alte Drucke](https://wiki.dnb.de/display/RDAINFO/AG+Alte+Drucke+%7C+RDA+und+Sondermaterialien). 
@@ -20,7 +22,13 @@ Dataformat: **MARC21**
 ## How metadata has been retrieved
 The metadata provided here has been retrieved using the SACHA-infrastructure ([SACHA](iiif.onb.ac.at). Each manifest contains MODS (Metadata Object Description Schema) and METS (Metadata Encoding And Transmission Standard) in JSON-Format. 
 
-Each **barcode** is identifier for a single copy of a distinct edition as well as the copy's digital representation.  
+Each **barcode** is identifier for a single copy of a distinct edition as well as the copy's digital representation. 
+
+List of elements / values: 
+
+Element | value | explanation
+------- | ----- | -----------
+title | title description | The title is given in the exact form as printed on the titlepage.  
 
  
  
