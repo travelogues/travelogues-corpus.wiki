@@ -26,9 +26,32 @@ Each **barcode** is identifier for a single copy of a distinct edition as well a
 
 List of elements / values: 
 
-Element | value | explanation
+label | value | explanation
 ------- | ----- | -----------
-title | title description | The title is given in the exact form as printed on the titlepage.  
+Contributor | contributors with GND-ID as attribute | List of contributors to the manifestation (RDA) including publishers and printers. Controlled vocabulary: GND. 
+Title | title statement | Full title. For volumes of multi-volume-editions with count and separate title for each volume. 
+Place | publication place |
+Publisher | publisher statement | publisher or printer statement as it appears in the resource.
+Date Issued | year of publication | exact dates with four digits (aaaa). Estimated dates are within brackets [aaaa]. 
+Extent | extent of the printed resource | number of pages and/ or leaves. Controlled vocabulary: RDA. 
+Subject Heading | list of subject headings with GND-ID as attributes, separated by comma. 
+Location | shelfmark | shelfmark of the original printed book available in the collection of the Austrian National Library. 
+Disseminator | provided by | default: Austrian Books Online. 
+Language | language of the manifestation | default is German. 
+Barcode | barcode as identifier for the digital resource | Note that one resource (manifestation) can have more than one barcode. The barcode is the identifier for each individual copy. 
+IDNR | AC-number as identifier for the metadata record | Ac-number is the identifier for metadata records in the Austrian Union Catalogue (OBVSG). You can also run a query in the Open Public Access Catalogue by means of this identifier. 
+Scan Date | scan date | date when resource was scanned by Google-Books: year-month-dayTtimestamp. 
+Process Date | process date | daten when processed by Google-Books (OCR-Reading): year-month-dayTtimestamp. 
+Copyright Expires as of | declaration of copyright | date when copyright as set by Google-Books for the use of the digital resources will expire: year-month-dayTtimestamp. 
+
+
+Please note: Metadata will be updated regularly. Updates will be announced. 
+2020-02-21: current metadata has not been uploaded yet. Metadata provided at that time is still an older version that stems from the old card catalogue. 
+
+
+
+
+
 
  
  
