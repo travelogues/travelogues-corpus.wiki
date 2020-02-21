@@ -1,5 +1,9 @@
 # Documentation for Metadata in travelogues-corpus 
 
+**Please note**: Metadata will be updated regularly. Updates will be announced. 
+
+2020-02-21: current metadata has not been uploaded yet. Metadata provided at that time is still an older version that stems from the old card catalogue. 
+
 ## Introduction
 This documentation is intended to provide information on (1) how the metadata for the travelogues-corpus has been edited, (2) which dataformat and (3) controlled vocabularies were used. A list of used entities with detailed explanations is added as well (4). 
 
@@ -50,9 +54,6 @@ Process Date | process date | daten when processed by Google-Books (OCR-Reading)
 Copyright Expires as of | declaration of copyright | date when copyright as set by Google-Books for the use of the digital resources will expire: year-month-dayTtimestamp. 
 
 
-**Please note**: Metadata will be updated regularly. Updates will be announced. 
-
-2020-02-21: current metadata has not been uploaded yet. Metadata provided at that time is still an older version that stems from the old card catalogue. 
 
 
 
