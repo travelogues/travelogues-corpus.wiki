@@ -51,6 +51,7 @@ Copyright Expires as of | declaration of copyright | date when copyright as set 
 
 
 **Please note**: Metadata will be updated regularly. Updates will be announced. 
+
 2020-02-21: current metadata has not been uploaded yet. Metadata provided at that time is still an older version that stems from the old card catalogue. 
 
 
