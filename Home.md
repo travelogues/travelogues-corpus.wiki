@@ -1,4 +1,4 @@
-# Documentation for Metadata in travelogues-corpus **!!UNDER CONSTRUCTION!!**
+# Documentation for Metadata in travelogues-corpus 
 
 ## Introduction
 This documentation is intended to provide information on (1) how the metadata for the travelogues-corpus has been edited, (2) which dataformat and (3) controlled vocabularies were used. A list of used entities with detailed explanations is added as well (4). 
@@ -39,7 +39,7 @@ Location | shelfmark | shelfmark of the original printed book available in the c
 Disseminator | provided by | default: Austrian Books Online. 
 Language | language of the manifestation | default is German. 
 Barcode | barcode as identifier for the digital resource | Note that one resource (manifestation) can have more than one barcode. The barcode is the identifier for each individual copy. 
-IDNR | AC-number as identifier for the metadata record | Ac-number is the identifier for metadata records in the Austrian Union Catalogue (OBVSG). You can also run a query in the Open Public Access Catalogue by means of this identifier. 
+IDNR | AC-number as identifier for the metadata record | AC-number is the identifier for metadata records in the Austrian Union Catalogue (OBVSG). You can also run a query in the [Open Public Access Catalogue](https://search.onb.ac.at/primo-explore/search?vid=ONB&lang=de_DE) by means of this identifier. 
 Scan Date | scan date | date when resource was scanned by Google-Books: year-month-dayTtimestamp. 
 Process Date | process date | daten when processed by Google-Books (OCR-Reading): year-month-dayTtimestamp. 
 Copyright Expires as of | declaration of copyright | date when copyright as set by Google-Books for the use of the digital resources will expire: year-month-dayTtimestamp. 
