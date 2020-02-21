@@ -7,7 +7,7 @@ This documentation is intended to provide information on (1) how the metadata fo
 ### History 
 The metadata provided originally stems from the Austrian National Library's old card catalogues. From 1848 until the beginning of the 20th century an extensive handwritten card catalogue was produced. Each sheet contained information on authors, titels, place of publication and year of publication as well as the edition's format and the copy's shelfmark. In the 1960ies those sheets were transferred to typewritten standardized cards by shortening information. For the alphabetical subject-catalogue cards were enriched with subject-headings following a local controlled vocabulary. Later these cards were OCR-ed and the extracted data ingested into the library administration system. Many mistakes were corrected and much lost information restored in the course of the Austrian-Books-Online project (ABO). Due to restricted resources metadata could not be enriched substantially in the ABO-project. For the Travelogues-project much of cleaning, evaluating and enriching metadata had to be done manually. 
 
-### Travelogues (1)
+### Travelogues-metadata in the library catalogue
 Instead of extracting metadata from the library's catalogue to transform it in a stand-alone database, we decided to use the library's administration system (ALMA - Exlibrisgroup) for initial search queries, for corpus-setup, for data-cleaning and data-enrichment. Therefore a unique application-profile has been developed, finding appropriate solutions for the project's needs by following the rules valid in the OBV (Österreichischer Bibliothekenverbund). 
 Each copy was carefully cecked and each edition extensively described by using information given in the resource itself or in domain-specific databases and bibliografies like [VD16 ](https://www.bsb-muenchen.de/sammlungen/historische-drucke/recherche/vd-16/), [VD17 ](http://www.vd17.de/), [VD18](https://gso.gbv.de/DB=1.65/?COOKIE=U8179,K8179,D1.65,E68eef848-a,I0,B8458++++++,SY,A,H6-12,,16-17,,19-21,,30,,50,,60-62,,73-75,,77,,88-90,NOESTERR.+NATIONALBIB+WIEN,R193.171.142.43,FN) or the [Bibliografie Reiseliteratur Eutin](https://lb-eutin.kreis-oh.de/index.php?id=352). 
 For individual elements and values see the list below. 
@@ -22,7 +22,12 @@ Dataformat: **MARC21**
 ## How metadata has been retrieved
 The metadata provided here has been retrieved using the SACHA-infrastructure ([SACHA](iiif.onb.ac.at). Each manifest available via SACHA contains MODS (Metadata Object Description Schema) and METS (Metadata Encoding And Transmission Standard) in JSON-Format. 
 
-Each **barcode** is identifier for a single copy of a distinct edition as well as the copy's digital representation. 
+## Which metadata is provided 
+Metadata provided in the JSON-files is only an extraction of metadata edited. They contain information on title, contributors, publication place, publishers, date of publication, language, extent and selected subject headings as well as structural metadata for the original printed resource and the digital resource. 
+The **barcode** is identifier for a single copy of a distinct edition as well as the copy's digital representation. 
+The **AC-number** is identifier for a single metadata-record in the library's Open Public Access Catalogue or the Austrian Union Catalogue. 
+For more detailed metadata you can search the [Open Public Access Catalogue](https://search.onb.ac.at/primo-explore/search?vid=ONB&lang=de_DE) by either using the AC-number as identifier or any other relevant search-term. 
+You can also retrieve metadata (MODS XML-files) via [SACHA](https://iiif.onb.ac.at/gui/manifest.html) by using the barcode as identifier, or directly by adding an individual barcode at the end of: https://iiif.onb.ac.at/mods/ [e.g. https://iiif.onb.ac.at/mods/Z185142104] 
 
 List of elements / values: 
 
@@ -45,7 +50,7 @@ Process Date | process date | daten when processed by Google-Books (OCR-Reading)
 Copyright Expires as of | declaration of copyright | date when copyright as set by Google-Books for the use of the digital resources will expire: year-month-dayTtimestamp. 
 
 
-Please note: Metadata will be updated regularly. Updates will be announced. 
+**Please note**: Metadata will be updated regularly. Updates will be announced. 
 2020-02-21: current metadata has not been uploaded yet. Metadata provided at that time is still an older version that stems from the old card catalogue. 
 
 
