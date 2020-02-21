@@ -23,7 +23,7 @@ Dataformat: **MARC21**
 The metadata provided here has been retrieved using the SACHA-infrastructure ([SACHA](iiif.onb.ac.at). Each manifest available via SACHA contains MODS (Metadata Object Description Schema) and METS (Metadata Encoding And Transmission Standard) in JSON-Format. 
 
 ## Which metadata is provided 
-Metadata provided in the JSON-files is only an extraction of metadata edited. They contain information on title, contributors, publication place, publishers, date of publication, language, extent and selected subject headings as well as structural metadata for the original printed resource and the digital resource. 
+The Metadata provided in the JSON-files is only an extraction of the metadata edited. Each JSOn-file contains information on title, contributors, publication place, publishers, date of publication, language, extent and selected subject headings as well as structural metadata for the original printed resource and the digital resource. 
 The **barcode** is identifier for a single copy of a distinct edition as well as the copy's digital representation. 
 The **AC-number** is identifier for a single metadata-record in the library's Open Public Access Catalogue or the Austrian Union Catalogue. 
 For more detailed metadata you can search the [Open Public Access Catalogue](https://search.onb.ac.at/primo-explore/search?vid=ONB&lang=de_DE) by either using the AC-number as identifier or any other relevant search-term. 
