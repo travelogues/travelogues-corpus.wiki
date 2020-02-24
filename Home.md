@@ -7,7 +7,7 @@
 ## Introduction
 This documentation is intended to provide information on (1) how we created the metadata to our corpus, (2) which dataformat and (3) controlled vocabularies we used. You find a list of used entities with detailed explanations below (4). 
 
-## How metadata has been edited
+## How we created the metadata 
 ### History - or where we started from 
 We currently work on correction and enrichment of the metadata to our corpus. The basic information for our enrichment stems from the Austrian National Library's old card catalogs. From 1848 until the beginning of the 20th century an extensive handwritten card catalog was produced. Each sheet of the still existing card catalog contains information on authors, titels, place of publication and year of publication as well as the edition's format and the copies' shelfmark. In the 1960ies these sheets were transferred to typewritten standardized cards by shortening information. From this time on librarians also produced an alphabetical subject-catalog by enriching copied cards with subject-headings following a local controlled vocabulary. Later these cards were read by means of Open Character Recognition (OCR) and the extracted data ingested into the library administration system. Within this translation process some information was lost, some was distorted. In course of the [Austrian Books Online project (ABO)](https://www.onb.ac.at/digitaler-lesesaal/austrian-books-online-abo) - the library's extensive digitalization-project - a team of librarians corrected a lot of mistakes and restored a lot of lost information. Due to restricted resources in this project metadata could not be enriched as much in detail as needed for our purpose. Thus for the Travelogues-project our datalibrarian had to do much cleaning, evaluating and enriching manually. 
 
@@ -33,7 +33,7 @@ The **AC-number** is identifier for a single metadata-record in the library's [O
 For more detailed metadata you can search the  [Open Public Access Catalogue](https://search.onb.ac.at/primo-explore/search?vid=ONB&lang=de_DE) by either using the AC-number as identifier or any other relevant search-term. 
 You can also retrieve metadata (MODS XML-files) via [SACHA](https://iiif.onb.ac.at/gui/manifest.html) by using the barcode as identifier, or directly by adding an individual barcode at the end of: https://iiif.onb.ac.at/mods/ [e.g. https://iiif.onb.ac.at/mods/Z185142104] 
 
-List of elements / values: 
+List of elements (labels) and values with explanations: 
 
 label | value | explanation
 ------- | ----- | -----------
